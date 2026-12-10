@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zolando | Nike ACG Wolf Tree</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/site.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+
+  <header class="site-header" id="inizio">
+    <div class="container">
+      <div class="header-main">
+        <a class="wordmark" href="index.html" aria-label="Zolando, pagina iniziale">zolando</a>
+        <form class="site-search" id="product-search" role="search">
+          <label for="search-query" class="visually-hidden">Cerca prodotti e marchi</label>
+          <input type="search" class="form-control" id="search-query" placeholder="Cerca prodotti" maxlength="80">
+          <button type="submit" class="search-submit" aria-label="Avvia la ricerca"><svg class="" width="24" height="24" aria-hidden="true" focusable="false"><use href="#icona-ricerca"></use></svg></button>
+        </form>
+        <ul class="header-tools list-unstyled mb-0" aria-label="Strumenti di acquisto">
+          <li>
+            <button class="tool-button" id="wishlist-toggle" type="button" data-view="wishlist" aria-label="Preferiti, lista dei desideri">
+              <svg class="" width="24" height="24" aria-hidden="true" focusable="false"><use href="#icona-cuore"></use></svg> <span class="tool-label">Preferiti</span><span class="tool-count" aria-hidden="true" hidden></span>
+            </button>
+          </li>
+          <li class="dropdown">
+            <button type="button" class="tool-button dropdown-toggle" id="account-toggle" data-bs-toggle="dropdown" data-bs-display="static" aria-label="Il mio account" aria-expanded="false" aria-controls="account-menu"><svg class="" width="24" height="24" aria-hidden="true" focusable="false"><use href="#icona-account"></use></svg> <span class="tool-label">Account</span></button>
+            <ul id="account-menu" class="dropdown-menu dropdown-menu-end" aria-labelledby="account-toggle">
+                <li><button type="button" class="dropdown-item" data-view="orders">I miei ordini</button></li>
+                <li><button type="button" class="dropdown-item" data-view="tracking">Traccia il mio ordine</button></li>
+                <li><button type="button" class="dropdown-item" data-view="my-returns">I miei resi</button></li>
+                <li><button type="button" class="dropdown-item" data-view="wishlist">Lista dei desideri</button></li>
+                <li><button type="button" class="dropdown-item" data-view="profile">Dati personali</button></li>
+            </ul>
+          </li>
+          <li>
+            <button class="tool-button" id="cart-toggle" type="button" data-view="cart" aria-label="Carrello">
+              <svg class="" width="24" height="24" aria-hidden="true" focusable="false"><use href="#icona-borsa"></use></svg> <span class="tool-label">Carrello</span><span class="tool-count" aria-hidden="true" hidden></span>
+            </button>
+          </li>
+          <li class="d-lg-none">
+            <button class="tool-button nav-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#category-nav" aria-controls="category-nav" aria-expanded="false">
+              <svg class="" width="24" height="24" aria-hidden="true" focusable="false"><use href="#icona-menu"></use></svg> <span class="tool-label">Menu</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <div class="collapse d-lg-block" id="category-nav">
+          <ul class="nav-list list-unstyled mb-0">
+          <li class="dropdown">
+            <button type="button" class="nav-trigger dropdown-toggle" id="donna-toggle" data-bs-toggle="dropdown" aria-expanded="false" aria-controls="donna-menu">Donna</button>
+            <ul id="donna-menu" class="dropdown-menu" aria-labelledby="donna-toggle">
+                <li><button type="button" class="dropdown-item" data-view="catalog:donna">Tutto donna</button></li>
+                <li><button type="button" class="dropdown-item" data-view="catalog:donna:novita">Novità</button></li>
+                <li><button type="button" class="dropdown-item" data-view="catalog:donna:felpe">Felpe</button></li>
+                <li><button type="button" class="dropdown-item" data-view="catalog:donna:giacche">Giacche</button></li>
+                <li><button type="button" class="dropdown-item" data-view="catalog:donna:pantaloni">Pantaloni</button></li>
+                <li><button type="button" class="dropdown-item sale-link" data-view="catalog:donna:saldi">Saldi donna</button></li>
+            </ul>
+          </li>
+          <li class="dropdown">
+            <button type="button" class="nav-trigger dropdown-toggle" id="uomo-toggle" data-bs-toggle="dropdown" aria-expanded="false" aria-controls="uomo-menu">Uomo</button>
+            <ul id="uomo-menu" class="dropdown-menu" aria-labelledby="uomo-toggle">
+                <li><button type="button" class="dropdown-item" data-view="catalog:uomo">Tutto uomo</button></li>
+                <li><button type="button" class="dropdown-item" data-view="catalog:uomo:novita">Novità</button></li>
+                <li><button type="button" class="dropdown-item" data-view="catalog:uomo:felpe">Felpe</button></li>
+                <li><button type="button" class="dropdown-item" data-view="catalog:uomo:giacche">Giacche</button></li>
+                <li><button type="button" class="dropdown-item" data-view="catalog:uomo:pantaloni">Pantaloni</button></li>
+                <li><button type="button" class="dropdown-item sale-link" data-view="catalog:uomo:saldi">Saldi uomo</button></li>
+            </ul>
+          </li>
+          <li class="dropdown">
+            <button type="button" class="nav-trigger dropdown-toggle" id="bambini-toggle" data-bs-toggle="dropdown" aria-expanded="false" aria-controls="bambini-menu">Bambini</button>
+            <ul id="bambini-menu" class="dropdown-menu" aria-labelledby="bambini-toggle">
+                <li><button type="button" class="dropdown-item" data-view="catalog:bambini">Tutto bambini</button></li>
+                <li><button type="button" class="dropdown-item" data-view="catalog:bambini:novita">Novità</button></li>
+                <li><button type="button" class="dropdown-item" data-view="catalog:bambini:felpe">Felpe</button></li>
+                <li><button type="button" class="dropdown-item" data-view="catalog:bambini:giacche">Giacche</button></li>
+                <li><button type="button" class="dropdown-item" data-view="catalog:bambini:pantaloni">Pantaloni</button></li>
+                <li><button type="button" class="dropdown-item sale-link" data-view="catalog:bambini:saldi">Saldi bambini</button></li>
+            </ul>
+          </li>
+          <li class="dropdown">
+            <button type="button" class="nav-trigger dropdown-toggle" id="scopri-toggle" data-bs-toggle="dropdown" aria-expanded="false" aria-controls="scopri-menu">Scopri</button>
+            <ul id="scopri-menu" class="dropdown-menu" aria-labelledby="scopri-toggle">
+                <li><button type="button" class="dropdown-item sale-link" data-view="catalog:tutti:saldi">Saldi</button></li>
+                <li><button type="button" class="dropdown-item" data-view="brands">Marchi</button></li>
+                <li><button type="button" class="dropdown-item" data-view="gift">Carte regalo</button></li>
+            </ul>
+          </li>
+          <li class="dropdown">
+            <button type="button" class="nav-trigger dropdown-toggle" id="aiuto-toggle" data-bs-toggle="dropdown" aria-expanded="false" aria-controls="aiuto-menu">Aiuto</button>
+            <ul id="aiuto-menu" class="dropdown-menu" aria-labelledby="aiuto-toggle">
+                <li><button type="button" class="dropdown-item" data-view="shipping">Spedizioni</button></li>
+                <li><button type="button" class="dropdown-item" data-view="returns">Come fare un reso</button></li>
+                <li><button type="button" class="dropdown-item" data-view="payments">Metodi di pagamento</button></li>
+                <li><button type="button" class="dropdown-item" data-view="faq">Domande frequenti</button></li>
+                <li><button type="button" class="dropdown-item" data-view="tracking">Traccia un ordine senza account</button></li>
+                <li><button type="button" class="dropdown-item" data-view="contact">Contatti</button></li>
+            </ul>
+          </li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container py-4" id="contenuto" tabindex="-1">
+    <!-- Hero -->
+    <header class="product-intro rounded-3 p-4 mb-4">
+      <p class="text-secondary mb-1">Maglia in pile</p>
+      <h1 class="h2" id="wolf-tree" tabindex="-1">Nike ACG · WOLF TREE - Felpa in pile</h1>
+      <p class="mb-0">Colore: black/anthracite/summit white</p>
+    </header>
+
+    <!-- Contenuto e sidebar -->
+    <div class="row g-4 mb-4">
+      <div class="col-md-8">
+        <img class="product-photo img-fluid rounded-3" src="images/felpa.webp" width="1440" height="1080" alt="Felpa in pile nera con mezza cerniera">
+      </div>
+      <div class="col-md-4">
+        <div class="purchase-card rounded-3 p-4 h-100">
+          <p class="product-price mb-0">71,99 €</p>
+          <p class="text-body-secondary mb-3">IVA inclusa · prima <s>119,99 €</s></p>
+          <form id="purchase-form" novalidate>
+            <label class="form-label fw-semibold" for="taglia">Taglia</label>
+            <select class="form-select" id="taglia" required aria-describedby="size-error">
+              <option value="">Scegli una taglia</option>
+              <option>XS</option>
+              <option>S</option>
+              <option>M</option>
+              <option>L</option>
+            </select>
+            <p class="field-error" id="size-error" hidden></p>
+            <div class="product-actions mt-3">
+              <button class="btn btn-dark flex-grow-1" type="submit">Aggiungi al carrello</button>
+              <button class="btn favorite-button" type="button" data-favorite="wolf-tree" aria-label="Salva nei preferiti: Wolf Tree" aria-pressed="false"><svg class="" width="24" height="24" aria-hidden="true" focusable="false"><use href="#icona-cuore"></use></svg></button>
+            </div>
+            <p class="status-message mb-0" id="purchase-status" role="status"></p>
+          </form>
+
+          <!-- Consegna e reso -->
+          <ul class="list-group mt-4">
+            <li class="list-group-item py-3">Venduto e spedito da <strong>Zolando</strong></li>
+            <li class="list-group-item py-3">
+              <svg aria-hidden="true" class="d-block mb-1" width="24" height="24"><use href="#icona-consegna"/></svg>
+              <div class="d-flex flex-wrap justify-content-between column-gap-3 fw-bold">
+                <span>ven 4 dic – lun 7 dic</span>
+                <span>gratuita</span>
+              </div>
+              Consegna standard <small class="d-block text-body-secondary">Date di esempio</small>
+            </li>
+            <li class="list-group-item py-3 d-flex align-items-center gap-2 fw-bold">
+              <svg aria-hidden="true" class="flex-shrink-0" width="24" height="24"><use href="#icona-spedizione"/></svg>
+              Spedizione e reso gratuiti
+            </li>
+            <li class="list-group-item py-3 d-flex align-items-center gap-2 fw-bold">
+              <svg aria-hidden="true" class="flex-shrink-0" width="24" height="24"><use href="#icona-reso"/></svg>
+              30 giorni per restituire il tuo ordine
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tre box -->
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4">
+        <div class="product-info rounded-3 p-4 h-100">
+          <h2 class="h5">Dettagli prodotto</h2>
+          <ul class="list-unstyled mb-0">
+            <li><strong>Tipo di sport:</strong> Escursionismo</li>
+            <li><strong>Vita:</strong> Elasticizzata</li>
+            <li><strong>Colletto:</strong> Con cerniera</li>
+            <li><strong>Chiusura:</strong> Cerniera</li>
+            <li><strong>Tasche:</strong> Con cerniera</li>
+            <li><strong>Polsini:</strong> A coste, elasticizzati</li>
+            <li><strong>Fantasia:</strong> Monocromo</li>
+            <li><strong>Dettagli:</strong> Fascia elastica in vita</li>
+            <li><strong>Strati:</strong> 2° strato (isolante) - pile</li>
+            <li><strong>Funzione:</strong> Traspirante</li>
+            <li><strong>Codice articolo:</strong> N8821J003-Q11</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="product-info rounded-3 p-4 h-100">
+          <h2 class="h5">Taglia e fit</h2>
+          <ul class="list-unstyled mb-0">
+            <li><strong>Vestibilità:</strong> Regular</li>
+            <li><strong>Linea:</strong> Diritta</li>
+            <li><strong>Lunghezza:</strong> Lunghezza normale</li>
+            <li><strong>Lunghezza manica:</strong> Lunghe</li>
+            <li><strong>Lunghezza delle maniche:</strong> 68 cm nella taglia S</li>
+            <li><strong>Lunghezza totale:</strong> 59 cm nella taglia S</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-12 col-lg-4">
+        <div class="product-info rounded-3 p-4 h-100">
+          <h2 class="h5">Tessuto e lavaggio</h2>
+          <dl class="material-list mb-0">
+            <dt>Composizione</dt>
+            <dd>100% poliestere</dd>
+            <dt>Come si sente</dt>
+            <dd>Pile Polartec, morbido e isolante.</dd>
+            <dt>Lavaggio</dt>
+            <dd>In lavatrice a 30 °C</dd>
+          </dl>
+          <button class="btn btn-link footer-link p-0" type="button" data-view="sustainability">Sostenibilità di Zolando</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="product-recommendations mt-5" aria-labelledby="recommendations">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+        <h2 class="h4 mb-0" id="recommendations">Potrebbe piacerti anche</h2>
+        <button type="button" class="btn btn-outline-dark" data-view="catalog:tutti">Vedi il catalogo</button>
+      </div>
+      <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-4">
+        <article class="col" id="wolf-tree-plus" tabindex="-1" aria-labelledby="wolf-tree-plus-title">
+          <img class="img-fluid rounded-3 mb-2" src="images/giacca-wolf-tree-plus.webp" width="300" height="433" loading="lazy" alt="Giacca in pile nera con cappuccio">
+          <p class="recommendation-brand fw-bold mb-0">Nike ACG</p>
+          <p id="wolf-tree-plus-title" class="recommendation-caption mb-1">WOLF TREE PLUS - Giacca in pile - black/summit white</p>
+          <p class="recommendation-price mb-0">149,99 €</p>
+        </article>
+        <article class="col" id="extreme-pile" tabindex="-1" aria-labelledby="extreme-pile-title">
+          <div class="position-relative mb-2">
+            <img class="img-fluid rounded-3" src="images/giacca-extreme-pile.webp" width="500" height="722" loading="lazy" alt="Giacca in pile nera a pelo lungo">
+            <div class="position-absolute bottom-0 start-0 p-2">
+              <span class="badge text-bg-danger">Promo</span>
+            </div>
+          </div>
+          <p class="recommendation-brand fw-bold mb-0">The North Face</p>
+          <p id="extreme-pile-title" class="recommendation-caption mb-1">M EXTREME PILE 2 FZ JACKET - Giacca in pile - tnf black</p>
+          <p class="text-danger recommendation-price fw-bold mb-0">da 122,50 €</p>
+          <p class="small text-secondary mb-0">Prezzo standard: <s>175,00 €</s> <span class="text-danger">Fino a -30%</span></p>
+          <p class="small text-secondary mb-0">Ultimo prezzo più basso: <s>148,75 €</s> <span class="text-danger">Fino a -18%</span></p>
+        </article>
+        <article class="col" id="nocta" tabindex="-1" aria-labelledby="nocta-title">
+          <div class="position-relative mb-2">
+            <img class="img-fluid rounded-3" src="images/giacca-nocta.webp" width="500" height="722" loading="lazy" alt="Giacca sportiva nera con collo alto">
+            <div class="position-absolute bottom-0 start-0 p-2">
+              <span class="badge text-bg-light">Tra i più amati</span>
+              <span class="badge text-bg-light">Mix &amp; match</span>
+            </div>
+          </div>
+          <p class="recommendation-brand fw-bold mb-0">Nike Sportswear</p>
+          <p id="nocta-title" class="recommendation-caption mb-1">NOCTA - Giacca sportiva - black/white</p>
+          <p class="recommendation-price mb-0">134,99 €</p>
+        </article>
+        <article class="col" id="tech-boreas" tabindex="-1" aria-labelledby="tech-boreas-title">
+          <div class="position-relative mb-2">
+            <img class="img-fluid rounded-3" src="images/felpa-tech-boreas.webp" width="500" height="720" loading="lazy" alt="Felpa nera con cerniera e pantaloni coordinati">
+            <div class="position-absolute bottom-0 start-0 p-2">
+              <span class="badge text-bg-light">Novità</span>
+            </div>
+          </div>
+          <p class="recommendation-brand fw-bold mb-0">Nike Sportswear</p>
+          <p id="tech-boreas-title" class="recommendation-caption mb-1">NIKE SPORTSWEAR MEN'S THERMA-FIT FULL-ZIP HOODIE TECH BOREAS - Felpa…</p>
+          <p class="recommendation-price mb-0">174,99 €</p>
+        </article>
+        <article class="col" id="giacca-a-vento" tabindex="-1" aria-labelledby="giacca-a-vento-title">
+          <div class="position-relative mb-2">
+            <img class="img-fluid rounded-3" src="images/giacca-a-vento.webp" width="500" height="722" loading="lazy" alt="Giacca a vento nera">
+            <div class="position-absolute bottom-0 start-0 p-2">
+              <span class="badge text-bg-danger">Promo</span>
+              <span class="badge text-bg-light">Mix &amp; match</span>
+            </div>
+          </div>
+          <p class="recommendation-brand fw-bold mb-0">Nike Performance</p>
+          <p id="giacca-a-vento-title" class="recommendation-caption mb-1">Giacca a vento - black</p>
+          <p class="text-danger recommendation-price fw-bold mb-0">da 55,49 €</p>
+          <p class="small text-secondary mb-0">Prezzo medio: <s>84,99 €</s> <span class="text-danger">Fino a -35%</span></p>
+          <p class="small mb-0"><span class="badge rounded-pill text-bg-light border">Plus</span> Consegna veloce</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="wordmark mb-2">zolando</p>
+          <p class="demo-label mb-0">Prototipo universitario di e-commerce.</p>
+        </div>
+        <nav aria-labelledby="footer-company">
+          <h2 id="footer-company" class="h6">Azienda</h2>
+          <ul class="footer-links list-unstyled mb-0">
+            <li><button type="button" class="footer-link" data-view="about">Chi siamo</button></li>
+            <li><button type="button" class="footer-link" data-view="sustainability">Sostenibilità</button></li>
+            <li><button type="button" class="footer-link" data-view="careers">Lavora con noi</button></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-help">
+          <h2 id="footer-help" class="h6">Aiuto</h2>
+          <ul class="footer-links list-unstyled mb-0">
+            <li><button type="button" class="footer-link" data-view="shipping">Spedizioni</button></li>
+            <li><button type="button" class="footer-link" data-view="returns">Come fare un reso</button></li>
+            <li><button type="button" class="footer-link" data-view="payments">Metodi di pagamento</button></li>
+            <li><button type="button" class="footer-link" data-view="faq">Domande frequenti</button></li>
+            <li><button type="button" class="footer-link" data-view="tracking">Traccia un ordine senza account</button></li>
+            <li><button type="button" class="footer-link" data-view="contact">Contatti</button></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal fade" id="site-dialog" tabindex="-1" aria-labelledby="dialog-title">
+    <div class="modal-dialog modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="dialog-title" tabindex="-1"></h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Chiudi"></button>
+        </div>
+        <div class="modal-body" id="dialog-body"></div>
+        <p class="visually-hidden" id="dialog-status" role="status"></p>
+      </div>
+    </div>
+  </div>
+  <p class="visually-hidden" id="site-status" role="status"></p>
+
+  <!-- Icone: i disegni richiamati sopra con <use> -->
+  <svg class="d-none" aria-hidden="true">
+    <symbol id="icona-ricerca" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 4 4"/>
+    </symbol>
+    <symbol id="icona-cuore" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20.5 9c0 3.5-4.1 6.7-8.5 10-4.4-3.3-8.5-6.5-8.5-10a4.5 4.5 0 0 1 8.5-2.1A4.5 4.5 0 0 1 20.5 9Z"/>
+    </symbol>
+    <symbol id="icona-account" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="7.5" r="3.25"/><path d="M5 20v-1.5a7 5 0 0 1 14 0V20"/>
+    </symbol>
+    <symbol id="icona-borsa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 8h14l1.5 13h-17L5 8Z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/>
+    </symbol>
+    <symbol id="icona-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 6h16M4 12h16M4 18h16"/>
+    </symbol>
+    <symbol id="icona-consegna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round">
+      <path d="M4.25 16.25h-2.5V4.5h13v11.75M8.25 16.25h8M20.25 16.25h2v-5L19 8h-4.25"/>
+      <circle cx="6.25" cy="17.25" r="2.25"/>
+      <circle cx="18.25" cy="17.25" r="2.25"/>
+    </symbol>
+    <symbol id="icona-spedizione" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2.5 10.25v-2l1.9-5.1q.5-1.4 2-1.4h12.4q1.5 0 2 1.4l1.95 5.1V20.5q0 1.75-1.75 1.75H4.25q-1.75 0-1.75-1.75v-1"/>
+      <path d="M2.5 8.25h20.25M10.6 1.75 8.85 8.25v6.25l3.75-1.75 3.75 1.75V8.25L14.6 1.75M1 13.25h4.5M1 16.25h4.5"/>
+    </symbol>
+    <symbol id="icona-reso" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5.5 1l-4 4 4 4M1.5 5h13a8 8 0 0 1 0 16H3"/>
+    </symbol>
+  </svg>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
