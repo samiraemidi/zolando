@@ -6,6 +6,7 @@
   <title>Zolando | Nike ACG Wolf Tree</title>
   <link href="css/bootstrap.min.css" rel="stylesheet">
   <link href="css/site.css" rel="stylesheet">
+  <link href="css/product-specifications.css" rel="stylesheet">
 </head>
 <body>
   <a class="skip-link" href="#contenuto">Vai al contenuto</a>
@@ -166,51 +167,142 @@
       </div>
     </div>
 
-    <!-- Tre box -->
-    <div class="row g-4">
+    <!-- Box informativi
+         mobile: uno sotto l'altro
+         da md (768px): Dettagli e Taglia affiancati, Composizione sotto a tutta larghezza
+         da lg (992px): i tre box affiancati, tutti della stessa misura -->
+    <div class="row g-4 product-specifications">
+
+      <!-- Dettagli prodotto -->
       <div class="col-md-6 col-lg-4">
-        <div class="product-info rounded-3 p-4 h-100">
-          <h2 class="h5">Dettagli prodotto</h2>
-          <ul class="list-unstyled mb-0">
-            <li><strong>Tipo di sport:</strong> Escursionismo</li>
-            <li><strong>Vita:</strong> Elasticizzata</li>
-            <li><strong>Colletto:</strong> Con cerniera</li>
-            <li><strong>Chiusura:</strong> Cerniera</li>
-            <li><strong>Tasche:</strong> Con cerniera</li>
-            <li><strong>Polsini:</strong> A coste, elasticizzati</li>
-            <li><strong>Fantasia:</strong> Monocromo</li>
-            <li><strong>Dettagli:</strong> Fascia elastica in vita</li>
-            <li><strong>Strati:</strong> 2° strato (isolante) - pile</li>
-            <li><strong>Funzione:</strong> Traspirante</li>
-            <li><strong>Codice articolo:</strong> N8821J003-Q11</li>
+        <div class="box-dettagli bg-body-tertiary rounded-3 p-4 h-100 d-flex flex-column">
+          <h2 class="h5 mb-3">Dettagli prodotto</h2>
+
+          <!-- Le tre caratteristiche principali: il nome appare al passaggio del mouse
+               (o al tocco / con il tasto Tab) -->
+          <div class="d-flex justify-content-around mb-4">
+            <div class="caratteristica bg-white rounded-3" tabindex="0"
+                 data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Escursionismo" aria-label="Escursionismo">
+              <img src="images/icona-montagna.svg" width="24" height="24" alt="">
+            </div>
+            <div class="caratteristica bg-white rounded-3" tabindex="0"
+                 data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Traspirante" aria-label="Traspirante">
+              <img src="images/icona-vento.svg" width="24" height="24" alt="">
+            </div>
+            <div class="caratteristica bg-white rounded-3" tabindex="0"
+                 data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="2° strato isolante" aria-label="2° strato isolante">
+              <img src="images/icona-strati.svg" width="24" height="24" alt="">
+            </div>
+          </div>
+
+          <!-- Costruzione -->
+          <p class="small text-secondary mb-1">Costruzione</p>
+          <ul class="list-unstyled mb-3">
+            <li class="d-flex align-items-center gap-2 py-2 border-top text-nowrap">
+              <img class="flex-shrink-0" src="images/icona-zip.svg" width="20" height="20" alt="">
+              Collo con mezza zip
+            </li>
+            <li class="d-flex align-items-center gap-2 py-2 border-top text-nowrap">
+              <img class="flex-shrink-0" src="images/icona-tasca.svg" width="20" height="20" alt="">
+              Tasche con zip
+            </li>
+            <li class="d-flex align-items-center gap-2 py-2 border-top text-nowrap">
+              <img class="flex-shrink-0" src="images/icona-elastico.svg" width="20" height="20" alt="">
+              Polsini a coste elastici
+            </li>
+            <li class="d-flex align-items-center gap-2 py-2 border-top border-bottom text-nowrap">
+              <img class="flex-shrink-0" src="images/icona-elastico.svg" width="20" height="20" alt="">
+              Fascia elastica in vita
+            </li>
           </ul>
+
+          <p class="small text-secondary mb-0 mt-auto">Cod. N8821J003-Q11</p>
         </div>
       </div>
+
+      <!-- Taglia e fit -->
       <div class="col-md-6 col-lg-4">
-        <div class="product-info rounded-3 p-4 h-100">
-          <h2 class="h5">Taglia e fit</h2>
-          <ul class="list-unstyled mb-0">
-            <li><strong>Vestibilità:</strong> Regular</li>
-            <li><strong>Linea:</strong> Diritta</li>
-            <li><strong>Lunghezza:</strong> Lunghezza normale</li>
-            <li><strong>Lunghezza manica:</strong> Lunghe</li>
-            <li><strong>Lunghezza delle maniche:</strong> 68 cm nella taglia S</li>
-            <li><strong>Lunghezza totale:</strong> 59 cm nella taglia S</li>
-          </ul>
+        <div class="box-taglia bg-body-tertiary rounded-3 p-4 h-100 d-flex flex-column">
+          <h2 class="h5 mb-3">Taglia e fit</h2>
+
+          <div class="scheda-taglia">
+
+            <!-- Barra delle taglie: spostando il pallino cambiano le misure -->
+            <div class="controlli">
+              <label class="small text-secondary mb-1 text-nowrap" for="taglia-misure">Vedi le misure per taglia</label>
+              <input class="form-range barra-taglie" type="range" id="taglia-misure" min="0" max="3" step="1" value="1"
+                     aria-valuetext="S">
+              <div class="etichette-taglie position-relative small mb-3" aria-hidden="true">
+                <span style="--i:0">XS</span>
+                <span style="--i:1">S</span>
+                <span style="--i:2">M</span>
+                <span style="--i:3">L</span>
+              </div>
+            </div>
+
+            <!-- Disegno della felpa (file in images/) con le misure sopra -->
+            <div class="disegno mb-3">
+              <div class="disegno-misure position-relative mx-auto">
+                <img class="w-100 d-block" src="images/misure-felpa.svg"
+                     alt="Disegno della felpa con la lunghezza della manica e la lunghezza totale">
+                <span class="misura misura-manica position-absolute"><span id="misura-manica">68</span> cm</span>
+                <span class="misura misura-totale position-absolute"><span id="misura-totale">59</span> cm</span>
+              </div>
+              <p class="small text-secondary text-center text-nowrap mt-2 mb-0" aria-live="polite">
+                Misure della taglia <strong id="taglia-scelta">S</strong>
+              </p>
+            </div>
+
+            <!-- Vestibilità e guida -->
+            <div class="info">
+              <ul class="list-unstyled d-flex flex-wrap gap-2 mb-3">
+                <li class="badge rounded-pill text-bg-dark fw-semibold px-3 py-2">Vestibilità regular</li>
+                <li class="badge rounded-pill bg-white text-body border fw-normal px-3 py-2">Linea diritta</li>
+                <li class="badge rounded-pill bg-white text-body border fw-normal px-3 py-2">Maniche lunghe</li>
+              </ul>
+              <a class="link-dark fw-bold small text-nowrap" href="#taglia-misure">Guida alle taglie →</a>
+            </div>
+
+          </div>
         </div>
       </div>
-      <div class="col-md-12 col-lg-4">
-        <div class="product-info rounded-3 p-4 h-100">
-          <h2 class="h5">Tessuto e lavaggio</h2>
-          <dl class="material-list mb-0">
-            <dt>Composizione</dt>
-            <dd>100% poliestere</dd>
-            <dt>Come si sente</dt>
-            <dd>Pile Polartec, morbido e isolante.</dd>
-            <dt>Lavaggio</dt>
-            <dd>In lavatrice a 30 °C</dd>
-          </dl>
-          <button class="btn btn-link footer-link p-0" type="button" data-view="sustainability">Sostenibilità di Zolando</button>
+
+      <!-- Composizione e lavaggio: la sfera di pile messa alla prova dal meteo -->
+      <div class="col-12 col-lg-4">
+        <div class="box-composizione bg-body-tertiary rounded-3 p-4 h-100 d-flex flex-column position-relative">
+          <h2 class="h5 mb-3">Composizione e lavaggio</h2>
+
+          <!-- La sfera: gira come la Terra, attorno passano sole, vento, pioggia, tornado e neve -->
+          <div class="d-flex justify-content-between align-items-center">
+            <p class="small text-secondary mb-0 text-nowrap">Il tessuto con ogni tempo</p>
+            <button class="btn btn-link link-dark fw-bold small p-0 text-decoration-none" type="button" id="sfera-pausa" aria-pressed="false">Pausa</button>
+          </div>
+          <div class="sfera" id="sfera-stage">
+            <div class="sfera-attesa small text-secondary" id="sfera-load">Sto preparando il tessuto…</div>
+          </div>
+          <div class="d-flex flex-wrap gap-2" id="sfera-pills" role="group" aria-label="Scegli il tempo"></div>
+
+          <!-- Tessuto in breve: i tre pallini aprono la scheda completa in sovraimpressione -->
+          <div class="riga-tessuto d-flex justify-content-between align-items-center gap-2 py-2 border-top border-bottom mt-auto">
+            <span class="d-flex align-items-center gap-2 text-nowrap"><img class="campione rounded-circle" src="images/pile.jpg" width="20" height="20" alt="">Pile · 100% poliestere</span>
+            <button class="btn-pallini" type="button" id="apri-tessuto" aria-expanded="false" aria-haspopup="dialog" aria-controls="scheda-tessuto" aria-label="Altre informazioni sul tessuto">
+              <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="4" cy="10" r="1.8"/><circle cx="10" cy="10" r="1.8"/><circle cx="16" cy="10" r="1.8"/></svg>
+            </button>
+          </div>
+
+          <!-- Scheda del tessuto in sovraimpressione: lo sfondo lascia intravedere la sfera -->
+          <div class="scheda-tessuto rounded-3 p-4" id="scheda-tessuto" role="dialog" aria-modal="false" aria-labelledby="titolo-tessuto" hidden>
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <h3 class="h5 mb-0" id="titolo-tessuto">Il tessuto</h3>
+              <button class="btn-close" type="button" id="chiudi-tessuto" aria-label="Chiudi"></button>
+            </div>
+            <ul class="list-unstyled mb-0">
+              <li class="d-flex justify-content-between gap-3 py-2 border-top"><span>Composizione</span><span class="text-end fw-semibold">100% poliestere</span></li>
+              <li class="d-flex justify-content-between align-items-center gap-3 py-2 border-top"><span>Struttura</span><span class="d-flex align-items-center gap-2 fw-semibold"><img class="campione rounded-circle" src="images/pile.jpg" width="20" height="20" alt="">Pile</span></li>
+              <li class="d-flex justify-content-between gap-3 py-2 border-top"><span>Tecnologia</span><span class="text-end fw-semibold">Polartec</span></li>
+              <li class="d-flex justify-content-between gap-3 py-2 border-top border-bottom"><span>Avvertenze</span><span class="text-end fw-semibold">Lavare in lavatrice a 30&nbsp;°C</span></li>
+            </ul>
+          </div>
         </div>
       </div>
     </div>
@@ -358,5 +450,8 @@
 
   <script src="js/bootstrap.bundle.min.js"></script>
   <script src="js/site.js"></script>
+  <script src="js/three.min.js"></script>
+  <script src="js/sfera-pile.js"></script>
+  <script src="js/product-specifications.js"></script>
 </body>
 </html>

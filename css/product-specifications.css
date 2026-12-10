@@ -1,0 +1,188 @@
+/* Raccordo Bootstrap dei pulsanti meteo della scheda originale. */
+button,
+a.btn {
+  border-radius: var(--bs-border-radius-pill) !important;
+}
+
+.product-specifications {
+  --bs-body-color: #212529;
+  --bs-secondary-rgb: 108, 117, 125;
+  color: var(--bs-body-color);
+  line-height: 1.5;
+}
+
+.product-specifications :is(h2, h3) {
+  color: inherit;
+  font-weight: 500;
+  letter-spacing: normal;
+}
+
+/* Dettagli prodotto */
+.product-specifications .caratteristica {
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border: 1px solid transparent;
+  cursor: default;
+  transition: border-color .15s;
+}
+
+.product-specifications .caratteristica:is(:hover, :focus-visible) {
+  border-color: var(--bs-border-color);
+}
+
+/* Taglia e fit */
+.product-specifications .barra-taglie::-webkit-slider-thumb { background: #212529; }
+.product-specifications .barra-taglie::-moz-range-thumb { background: #212529; }
+.product-specifications .barra-taglie:focus::-webkit-slider-thumb {
+  box-shadow: 0 0 0 .25rem rgba(33, 37, 41, .25);
+}
+
+.product-specifications .etichette-taglie { height: 1.25rem; }
+.product-specifications .etichette-taglie span {
+  position: absolute;
+  left: calc(.5rem + var(--i) * (100% - 1rem) / 3);
+  transform: translateX(-50%);
+  color: var(--bs-secondary-color);
+}
+
+.product-specifications .etichette-taglie .attiva {
+  color: var(--bs-body-color);
+  font-weight: 700;
+}
+
+.product-specifications .disegno-misure { max-width: 300px; }
+.product-specifications .misura {
+  color: #d85a30;
+  font-size: .85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.product-specifications .misura-manica { left: min(80%, calc(100% - 3rem)); top: 26%; }
+.product-specifications .misura-totale { left: 42%; top: 57%; }
+.product-specifications .box-taglia { container-type: inline-size; }
+
+.product-specifications .scheda-taglia {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.product-specifications .scheda-taglia .info { margin-top: auto; }
+.product-specifications .scheda-taglia .info a { text-underline-offset: auto; }
+
+@container (min-width: 480px) {
+  .product-specifications .scheda-taglia {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1.5rem;
+    align-items: center;
+  }
+
+  .product-specifications .scheda-taglia .disegno {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+}
+
+/* Composizione e lavaggio */
+.product-specifications .sfera {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+.product-specifications .sfera canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.product-specifications .sfera-attesa {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+.product-specifications .sfera-fallback {
+  align-content: center;
+  gap: .75rem;
+  padding-inline: .5rem;
+  text-align: center;
+}
+
+.product-specifications .sfera-fallback img {
+  width: 52%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.product-specifications #sfera-pills { margin-bottom: 1rem; }
+.product-specifications #sfera-pills .btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.product-specifications #sfera-pills .btn-dark::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: calc(var(--p, 0) * 100%);
+  height: 2px;
+  background: rgba(255, 255, 255, .5);
+  content: "";
+}
+
+.product-specifications .btn-pallini {
+  display: grid;
+  flex: 0 0 2.25rem;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 1px solid var(--bs-border-color);
+  background: #fff;
+  color: var(--bs-body-color);
+}
+
+.product-specifications .btn-pallini svg { fill: currentColor; }
+.product-specifications .btn-pallini:hover { border-color: var(--bs-body-color); }
+.product-specifications #sfera-pausa[hidden],
+.product-specifications #sfera-pills[hidden] { display: none !important; }
+
+.product-specifications .scheda-tessuto {
+  position: absolute;
+  z-index: 5;
+  inset: 0;
+  overflow-y: auto;
+  background: rgba(248, 249, 250, .72);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+}
+
+.product-specifications .scheda-tessuto[hidden] { display: none; }
+
+.product-specifications .campione {
+  flex-shrink: 0;
+  object-fit: cover;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .08);
+}
+
+.product-specifications :is(.box-dettagli li, .riga-tessuto > span) {
+  white-space: normal !important;
+}
+
+@media (min-width: 992px) {
+  .product-specifications .sfera { max-width: 270px; }
+
+  .product-specifications .box-dettagli .list-unstyled li {
+    padding-block: .85rem !important;
+  }
+}
